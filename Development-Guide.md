@@ -33,6 +33,7 @@ You should now have a web console you can use to help identify problems.
 1. in `config/local.js`, increase the `version` value
 1. `cordova build ios --environment=development`
 1. Open `cordova/platforms/build/ios/YOUR_APP_NAME.app` in Xcode 
+1. Check the version number (you may need to increment it manually)
 1. Set the device (to the right of the Play/Stop buttons) to *Generic iOS Device*
 1. Select `Product->Archive`
 1. If an error comes up about signing the code, make sure that...
