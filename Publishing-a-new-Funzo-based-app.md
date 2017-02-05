@@ -35,7 +35,7 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 
 ## iOS
 ### Prerequisites
-**FIXME:** These instructions are very rough and need work
+**FIXME:** These instructions are very rough and need work. For now, see [the Cordova iOS docs](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.htm) and the Apple docs to which it links for details. 
 
 1. Have a Mac (you cannot build iOS apps without OSX)
 1. Follow the instructions [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements) to install Xcode and other requirements.
