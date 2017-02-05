@@ -22,7 +22,7 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Open a command-line terminal in your `funzo-app` directory
 1. Edit `config/custom/default.js` and increment the `app.version` value
 1. Run the following: `ember build &&(cd cordova && cordova build android --release)`
-  * This will print a list of two `.apk` files when it completes. Paste these into the next command...
+  * This should print a list of two `.apk` files when it completes (if it didn't, something went wrong and you should fix that before proceeding). Paste these into the next command...
 1. Change the `.keystore` location in the following command, paste the filenames output by the last command at the end of it, and run it: `./scripts/sign_apk.sh /PATH/TO/MY.keystore PASTE_APK_FILENAMES_HERE`
   * If your key is called something other than `funzo-app`, you can specify it as an argument after the keystore.
 1. You should now see two `.apk` files when you run `ls *.apk`
