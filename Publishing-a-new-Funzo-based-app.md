@@ -1,6 +1,6 @@
 ## Android
 ### Prerequisites
-1. Clone and build funzo, following the instructions in README.md
+1. Clone and build funzo, following the instructions in [README.md](https://github.com/tunapanda/funzo-app/blob/master/README.md)
 1. Create a Google developer account
 1. Create a developer key and store it in a `.keystore` file
 1. Install Java
