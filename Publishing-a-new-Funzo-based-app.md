@@ -36,6 +36,7 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 ## iOS
 ### Prerequisites
 **FIXME:** These instructions are very rough and need work
+
 1. Have a Mac (you cannot build iOS apps without OSX)
 1. Follow the instructions [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements) to install Xcode and other requirements.
 1. Set up a requisite key and signing profile (*FIXME:* get detailed instructions)
