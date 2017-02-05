@@ -5,7 +5,7 @@
 1. Create a developer key and store it in a `.keystore` file
 1. Install Java
 1. Install the `zipalign` command-line utility (usually included with Java)
-1. Install the Android developer tools (**FIXME:** how?)
+1. Install the Android developer tools (go [here](https://developer.android.com/studio/index.html#downloads), then either install the full Android Studio IDE or scroll down to "Get just the command line tools")
 1. Run the Android SDK Manager (`Android/tools/android`) and install the following packages:
   * Android SDK Tools
   * Android SDK Platform Tools
