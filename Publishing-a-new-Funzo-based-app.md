@@ -21,11 +21,9 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 
 1. Open a command-line terminal in your `funzo-app` directory
 1. Edit `config/custom/default.js` and increment the `app.version` value
-1. Run the following: `ember build --environment=production &&(cd cordova && cordova build android --release)`
-  * This should print a list of two `.apk` files when it completes (if it didn't, something went wrong and you should fix that before proceeding). Paste these into the next command...
-1. Change the `.keystore` location in the following command, paste the filenames output by the last command at the end of it, and run it: `./scripts/sign_apk.sh /PATH/TO/MY.keystore PASTE_APK_FILENAMES_HERE`
-  * If your key is called something other than `funzo-app`, you can specify it as an argument after the keystore.
-1. You should now see two `.apk` files when you run `ls *.apk`
+1. Run `ember build --environment=production`
+1. Run (cd cordova && cordova build android --release -- --keystore=/PATH/TO/MY.keystore --alias=funzo-app.certell)`
+1. You should now see four `.apk` files when you run `ls *.apk`. You can delete the two that have `unsigned` in their names. 
 1. Log into the [Play Developer Console](https://play.google.com/apps/publish/)
 1. Select your app
 1. On the left menu, click APK
@@ -34,3 +32,16 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Select a publishing option
 1. Follow any other prompts you get, and soon your app should appear in the Play store!
 
+
+## iOS
+### Prerequisites
+**FIXME:** These instructions are very rough and need work
+1. Have a Mac (you cannot build iOS apps without OSX)
+1. Follow the instructions [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements) to install Xcode and other requirements.
+1. Set up a requisite key and signing profile (*FIXME:* get detailed instructions)
+1. Run `(cd cordova && cordova build ios)`
+1. Open `cordova/platforms/ios/YOUR_APP_NAME.xcodeproj` in Xcode
+1. On the *General* tab, make sure *Automatic Signing* is checked, and your team is selected from the Team dropdown
+1. On the *Build Settings* tab, under *Code Signing Identity*, and make sure your teams key is selected for all items
+1. Select *Product->Archive* 
+1. Follow the prompts to upload the build to the Apple store
