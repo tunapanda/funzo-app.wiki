@@ -42,6 +42,8 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Set up a requisite key and signing profile (*FIXME:* get detailed instructions)
 
 # For each new release
+*Note:* There's probably a better way to do this without having to use Xcode
+
 1. Run `(cd cordova && cordova build ios)`
 1. Open `cordova/platforms/ios/YOUR_APP_NAME.xcodeproj` in Xcode
 1. On the *General* tab, make sure *Automatic Signing* is checked, and your team is selected from the Team dropdown
