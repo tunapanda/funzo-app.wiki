@@ -40,6 +40,8 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Have a Mac (you cannot build iOS apps without OSX)
 1. Follow the instructions [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements) to install Xcode and other requirements.
 1. Set up a requisite key and signing profile (*FIXME:* get detailed instructions)
+
+# For each new release
 1. Run `(cd cordova && cordova build ios)`
 1. Open `cordova/platforms/ios/YOUR_APP_NAME.xcodeproj` in Xcode
 1. On the *General* tab, make sure *Automatic Signing* is checked, and your team is selected from the Team dropdown
