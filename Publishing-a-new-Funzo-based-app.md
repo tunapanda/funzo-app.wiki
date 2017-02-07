@@ -40,6 +40,9 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Have a Mac (you cannot build iOS apps without OSX)
 1. Follow the instructions [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements) to install Xcode and other requirements.
 1. Set up a requisite key and signing profile (*FIXME:* get detailed instructions)
+1. Clone this repository and install its dependencies, following the instructions in [README.md](https://github.com/tunapanda/funzo-app/blob/master/README.md)
+1. Create a copy of the template file in `config/custom/` called `config/custom/default.js`
+1. Edit your `default.js`, and set all the variables to something appropriate for your app
 
 # For each new release
 *Note:* There's probably a better way to do this without having to use Xcode
