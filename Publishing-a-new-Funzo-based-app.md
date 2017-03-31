@@ -2,7 +2,10 @@
 ### Prerequisites
 1. Create a Google developer account
 1. Create a developer key called `funzo-app` and store it in a `.keystore` file: 
-    > `keytool -genkey -v -keystore /PATH/TO/MY.keystore -alias funzo-app -keyalg RSA -keysize 2048 -validity 10000`
+    ```
+    KEYSTORE=/PATH/TO/MY.keystore
+    keytool -genkey -v -keystore $KEYSTORE -alias funzo-app -keyalg RSA -keysize 2048 -validity 10000
+    ```
 1. Install the Java JRE
 1. Install the Android developer tools (go [here](https://developer.android.com/studio/index.html#downloads), then either install the full Android Studio IDE or scroll down to "Get just the command line tools")
 1. Run the Android SDK Manager (`Android/tools/android`) and install the following packages:
@@ -15,18 +18,31 @@
 1. Clone this repository and install its dependencies, following the instructions in [README.md](https://github.com/tunapanda/funzo-app/blob/master/README.md)
 1. Create a copy of the template file in `config/custom/` called `config/custom/default.js`
 1. Edit your `default.js`, and set all the variables to something appropriate for your app
+1. Set up the ability to build for android:
+    ```
+    cd funzo-app/cordova
+    cordova platform add android
+    ```
 
 ## For each new release
 Before you begin, make sure you have a copy of your keystore, and know the name and password of your key.
 
 1. Open a command-line terminal in your `funzo-app` directory
 1. Make the `zipalign` utility available to the build process by putting the android build tools in your PATH: (the following command assuming the `Android` directory is in your homedir) 
-    > `export PATH=$PATH:~/Android/build-tools/23.0.3`  
+    ```
+    export PATH=$PATH:~/Android/build-tools/23.0.3
+    ```  
 1. Edit `config/custom/default.js` and increment the `app.version` value
 1. Build the app: 
-    > `ember build --environment=production`
+    ```
+    ember build --environment=production
+    ```
 1. And now package it for Android 
-    > `(cd cordova && cordova build android --release -- --keystore=/PATH/TO/MY.keystore --alias=funzo-app)`
+    ```
+    KEYSTORE=/PATH/TO/MY.keystore
+    cd cordova
+    cordova build android --release -- --keystore=$KEYSTORE --alias=funzo-app
+    ```
 1. You should now see four `.apk` files when you run `ls *.apk`. You can delete the two that have `unsigned` in their names. 
 1. Log into the [Play Developer Console](https://play.google.com/apps/publish/)
 1. Select your app
