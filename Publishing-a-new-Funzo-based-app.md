@@ -1,7 +1,7 @@
 ## Android
 ### Prerequisites
 1. Create a Google developer account
-1. Create a developer key called `funzo-app` and store it in a `.keystore` file: 
+1. [Create a developer key](https://developer.android.com/studio/publish/app-signing.html#secure-key) called `funzo-app` and store it in a `.keystore` file: 
     ```
     KEYSTORE=/PATH/TO/MY.keystore
     keytool -genkey -v -keystore $KEYSTORE -alias funzo-app -keyalg RSA -keysize 2048 -validity 10000
