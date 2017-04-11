@@ -30,7 +30,8 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Open a command-line terminal in your `funzo-app` directory
 1. Make the `zipalign` utility available to the build process by putting the android build tools in your PATH: (the following command assuming the `Android` directory is in your homedir) 
     ```
-    export PATH=$PATH:~/Android/build-tools/23.0.3
+    export ANDROID_HOME=~/Android
+    export PATH=$PATH:${ANDROID_HOME}/build-tools/23.0.3
     ```  
 1. Edit `config/custom/default.js` and increment the `app.version` value
 1. Build the app: 
