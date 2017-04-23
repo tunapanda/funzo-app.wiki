@@ -72,5 +72,9 @@ Before you begin, make sure you have a copy of your keystore, and know the name 
 1. Open `cordova/platforms/ios/YOUR_APP_NAME.xcodeproj` in Xcode
 1. On the *General* tab, make sure *Automatic Signing* is checked, and your team is selected from the Team dropdown
 1. On the *Build Settings* tab, under *Code Signing Identity*, and make sure your teams key is selected for all items
+1. Optional: test under emulation
+  1. Select the device you want to emulate by clicking the device button (to the right of the Play and Stop buttons in the upper left)
+  1. Click the Play button
+1. Click the device button and select `Generic iOS Device`
 1. Select *Product->Archive* 
 1. Follow the prompts to upload the build to the Apple store
